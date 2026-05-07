@@ -1,0 +1,37 @@
+﻿{
+  "version": 2,
+  "configurations": [
+    {
+      "name": "x64-Debug",
+      "generator": "Ninja",
+      "configurationType": "Debug",
+      "inheritEnvironments": [ "msvc_x64_x64" ],
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": "",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "variables": [
+        {
+          "name": "OpenCV_DIR",
+          "value": "C:/lib/build_opencv/install/x64/vc17/lib",
+          "type": "PATH"
+        },
+        {
+          "name": "CMAKE_MAKE_PROGRAM",
+          "value": "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe",
+          "type": "FILEPATH"
+        }
+      ]
+    }
+  ],
+  "launch": [
+    {
+      "name": "face_recognizer (Debug)",
+      "project": "face_recognizer",
+      "executable": "${projectDir}\\out\\build\\x64-Debug\\face_recognizer.exe",
+      "cwd": "${projectDir}\\out\\build\\x64-Debug",
+      "args": [ "ref.jpg", "target.jpg", "haarcascade_frontalface_alt.xml", "face_recognition_sface_2021dec.onnx" ]
+    }
+  ]
+}

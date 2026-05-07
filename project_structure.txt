@@ -1,0 +1,512 @@
+Folder PATH listing for volume OS
+Volume serial number is 807E-B7C8
+C:.
+|   project_structure.txt
+|   readme.txt
+|   
++---opencv-facerec-image
+|   |   CMakeLists.txt
+|   |   CMakeSettings.json
+|   |   face_recognition_sface_2021dec.onnx
+|   |   haarcascade_frontalface_alt.xml
+|   |   main.cpp
+|   |   opencv_world4110.lib
+|   |   opencv_world4110d.lib
+|   |   
+|   +---.vs
+|   |   |   CMake Overview
+|   |   |   cmake.db
+|   |   |   CMakeWorkspaceSettings.json
+|   |   |   launch.vs.json
+|   |   |   ProjectSettings.json
+|   |   |   slnx.sqlite
+|   |   |   VSWorkspaceState.json
+|   |   |   
+|   |   \---opencv-facerec-image
+|   |       +---CopilotIndices
+|   |       |   \---17.12.53.23981
+|   |       |           CodeChunks.db
+|   |       |           CodeChunks.db-shm
+|   |       |           CodeChunks.db-wal
+|   |       |           SemanticSymbols.db
+|   |       |           SemanticSymbols.db-shm
+|   |       |           SemanticSymbols.db-wal
+|   |       |           
+|   |       +---FileContentIndex
+|   |       |       53c5b15d-0d5e-47ba-88a4-01969ca13d1d.vsidx
+|   |       |       7aad51d5-f457-4b95-80a9-959dc999557f.vsidx
+|   |       |       83a4e1d7-3423-4ef3-878f-d303e01d8e2c.vsidx
+|   |       |       d03b6e9e-bb3b-4fe8-9a42-ff9ba2de2052.vsidx
+|   |       |       f5155de4-ecbe-45e9-a0bb-d8152340c8f7.vsidx
+|   |       |       
+|   |       \---v17
+|   |           |   Browse.VC.db
+|   |           |   Browse.VC.db-shm
+|   |           |   Browse.VC.db-wal
+|   |           |   DocumentLayout.backup.json
+|   |           |   DocumentLayout.json
+|   |           |   
+|   |           \---ipch
+|   |               \---AutoPCH
+|   |                   +---aaece1ec69059c00
+|   |                   |       MAIN.ipch
+|   |                   |       
+|   |                   \---de20e5d2c948dc05
+|   |                           MAIN.ipch
+|   |                           
+|   +---build
+|   |   |   cmake_install.cmake
+|   |   |   face_detector
+|   |   |   face_recognizer
+|   |   |   image_viewer
+|   |   |   Makefile
+|   |   |   video_face_recognizer
+|   |   |   webcam_face_recognizer
+|   |   |   
+|   |   \---CMakeFiles
+|   |       |   .DS_Store
+|   |       |   cmake.check_cache
+|   |       |   CMakeConfigureLog.yaml
+|   |       |   CMakeDirectoryInformation.cmake
+|   |       |   InstallScripts.json
+|   |       |   Makefile.cmake
+|   |       |   Makefile2
+|   |       |   progress.marks
+|   |       |   TargetDirectories.txt
+|   |       |   
+|   |       +---4.0.1
+|   |       |   |   CMakeCXXCompiler.cmake
+|   |       |   |   CMakeDetermineCompilerABI_CXX.bin
+|   |       |   |   CMakeSystem.cmake
+|   |       |   |   
+|   |       |   \---CompilerIdCXX
+|   |       |       |   a.out
+|   |       |       |   CMakeCXXCompilerId.cpp
+|   |       |       |   
+|   |       |       \---tmp
+|   |       +---CMakeScratch
+|   |       +---face_detector.dir
+|   |       |       build.make
+|   |       |       cmake_clean.cmake
+|   |       |       compiler_depend.make
+|   |       |       compiler_depend.ts
+|   |       |       depend.make
+|   |       |       DependInfo.cmake
+|   |       |       flags.make
+|   |       |       link.txt
+|   |       |       main.cpp.o
+|   |       |       main.cpp.o.d
+|   |       |       progress.make
+|   |       |       
+|   |       +---face_recognizer.dir
+|   |       |       build.make
+|   |       |       cmake_clean.cmake
+|   |       |       compiler_depend.internal
+|   |       |       compiler_depend.make
+|   |       |       compiler_depend.ts
+|   |       |       depend.make
+|   |       |       DependInfo.cmake
+|   |       |       flags.make
+|   |       |       link.txt
+|   |       |       main.cpp.o
+|   |       |       main.cpp.o.d
+|   |       |       progress.make
+|   |       |       
+|   |       +---image_viewer.dir
+|   |       |       build.make
+|   |       |       cmake_clean.cmake
+|   |       |       compiler_depend.make
+|   |       |       compiler_depend.ts
+|   |       |       depend.make
+|   |       |       DependInfo.cmake
+|   |       |       flags.make
+|   |       |       link.txt
+|   |       |       main.cpp.o
+|   |       |       main.cpp.o.d
+|   |       |       progress.make
+|   |       |       
+|   |       +---pkgRedirects
+|   |       +---video_face_recognizer.dir
+|   |       |       build.make
+|   |       |       cmake_clean.cmake
+|   |       |       compiler_depend.make
+|   |       |       compiler_depend.ts
+|   |       |       depend.make
+|   |       |       DependInfo.cmake
+|   |       |       flags.make
+|   |       |       link.txt
+|   |       |       main.cpp.o
+|   |       |       main.cpp.o.d
+|   |       |       progress.make
+|   |       |       
+|   |       \---webcam_face_recognizer.dir
+|   |               build.make
+|   |               cmake_clean.cmake
+|   |               compiler_depend.make
+|   |               compiler_depend.ts
+|   |               depend.make
+|   |               DependInfo.cmake
+|   |               flags.make
+|   |               link.txt
+|   |               main.cpp.o
+|   |               main.cpp.o.d
+|   |               progress.make
+|   |               
+|   \---out
+|       \---build
+|           \---x64-Debug
+|               |   .ninja_deps
+|               |   .ninja_log
+|               |   642b94d032a8292b07550126934173f6-opencv_videoio_ffmpeg.dll
+|               |   a8c3560c8f20e1ae465bef81580fa92c-opencv_videoio_ffmpeg_64.dll
+|               |   build.ninja
+|               |   CMakeCache.txt
+|               |   cmake_install.cmake
+|               |   face_recognition_sface_2021dec.onnx
+|               |   face_recognizer.exe
+|               |   face_recognizer.ilk
+|               |   face_recognizer.pdb
+|               |   haarcascade_frontalface_alt.xml
+|               |   IMG-20160904-WA0014.jpg
+|               |   IMG_1932.PNG
+|               |   IMG_5438.jpg
+|               |   opencv_calib3d4110d.dll
+|               |   opencv_calib3d4110d.exp
+|               |   opencv_calib3d4110d.lib
+|               |   opencv_calib3d4110d.pdb
+|               |   opencv_calib3d4120d.dll
+|               |   opencv_core4110d.dll
+|               |   opencv_core4110d.exp
+|               |   opencv_core4110d.lib
+|               |   opencv_core4110d.pdb
+|               |   opencv_core4120d.dll
+|               |   opencv_dnn4110d.dll
+|               |   opencv_dnn4110d.exp
+|               |   opencv_dnn4110d.lib
+|               |   opencv_dnn4110d.pdb
+|               |   opencv_dnn4120d.dll
+|               |   opencv_features2d4110d.dll
+|               |   opencv_features2d4110d.exp
+|               |   opencv_features2d4110d.lib
+|               |   opencv_features2d4110d.pdb
+|               |   opencv_features2d4120d.dll
+|               |   opencv_flann4110d.dll
+|               |   opencv_flann4110d.exp
+|               |   opencv_flann4110d.lib
+|               |   opencv_flann4110d.pdb
+|               |   opencv_flann4120d.dll
+|               |   opencv_highgui4110d.dll
+|               |   opencv_highgui4110d.exp
+|               |   opencv_highgui4110d.lib
+|               |   opencv_highgui4110d.pdb
+|               |   opencv_highgui4120d.dll
+|               |   opencv_imgcodecs4110d.dll
+|               |   opencv_imgcodecs4110d.exp
+|               |   opencv_imgcodecs4110d.lib
+|               |   opencv_imgcodecs4110d.pdb
+|               |   opencv_imgcodecs4120d.dll
+|               |   opencv_imgproc4110d.dll
+|               |   opencv_imgproc4110d.exp
+|               |   opencv_imgproc4110d.lib
+|               |   opencv_imgproc4110d.pdb
+|               |   opencv_imgproc4120d.dll
+|               |   opencv_objdetect4110d.dll
+|               |   opencv_objdetect4110d.exp
+|               |   opencv_objdetect4110d.lib
+|               |   opencv_objdetect4110d.pdb
+|               |   opencv_objdetect4120d.dll
+|               |   opencv_videoio4120d.dll
+|               |   opencv_videoio_ffmpeg.dll
+|               |   opencv_videoio_ffmpeg4120_64.dll
+|               |   opencv_videoio_ffmpeg_64.dll
+|               |   opencv_world4110.lib
+|               |   opencv_world4110d.lib
+|               |   ref.jpg
+|               |   target.jpg
+|               |   VSInheritEnvironments.txt
+|               |   
+|               +---.cmake
+|               |   \---api
+|               |       \---v1
+|               |           +---query
+|               |           |   \---client-MicrosoftVS
+|               |           |           query.json
+|               |           |           
+|               |           \---reply
+|               |                   cache-v2-d3768947ac80837dac33.json
+|               |                   cmakeFiles-v1-170d50b10f88c10bda42.json
+|               |                   codemodel-v2-438b6ead2def79ae7937.json
+|               |                   directory-.-Debug-d0094a50bb2071803777.json
+|               |                   index-2025-04-24T00-22-10-0916.json
+|               |                   target-face_recognizer-Debug-2ac2c50c2791aa9f3ef5.json
+|               |                   toolchains-v1-25b67f7a4fede9ab4fd3.json
+|               |                   
+|               +---CMakeFiles
+|               |   |   cmake.check_cache
+|               |   |   CMakeConfigureLog.yaml
+|               |   |   rules.ninja
+|               |   |   TargetDirectories.txt
+|               |   |   
+|               |   +---3.29.5-msvc4
+|               |   |   |   CMakeCXXCompiler.cmake
+|               |   |   |   CMakeDetermineCompilerABI_CXX.bin
+|               |   |   |   CMakeRCCompiler.cmake
+|               |   |   |   CMakeSystem.cmake
+|               |   |   |   
+|               |   |   \---CompilerIdCXX
+|               |   |       |   CMakeCXXCompilerId.cpp
+|               |   |       |   CMakeCXXCompilerId.exe
+|               |   |       |   CMakeCXXCompilerId.obj
+|               |   |       |   
+|               |   |       \---tmp
+|               |   +---face_recognizer.dir
+|               |   |       embed.manifest
+|               |   |       intermediate.manifest
+|               |   |       main.cpp.obj
+|               |   |       manifest.rc
+|               |   |       manifest.res
+|               |   |       vc140.pdb
+|               |   |       
+|               |   +---pkgRedirects
+|               |   \---ShowIncludes
+|               |           foo.h
+|               |           main.c
+|               |           main.obj
+|               |           
+|               \---Testing
+|                   \---Temporary
+|                           LastTest.log
+|                           
++---opencv-facerec-video
+|   |   .DS_Store
+|   |   CMakeLists.txt
+|   |   face_recognition_sface_2021dec.onnx
+|   |   haarcascade_frontalface_alt.xml
+|   |   main.cpp
+|   |   opencv_world4110.lib
+|   |   opencv_world4110d.lib
+|   |   
+|   \---build
+|       |   .DS_Store
+|       |   cmake_install.cmake
+|       |   face_detector
+|       |   face_recognizer
+|       |   image_viewer
+|       |   Makefile
+|       |   video_face_recognizer
+|       |   webcam_face_recognizer
+|       |   
+|       \---CMakeFiles
+|           |   .DS_Store
+|           |   cmake.check_cache
+|           |   CMakeConfigureLog.yaml
+|           |   CMakeDirectoryInformation.cmake
+|           |   InstallScripts.json
+|           |   Makefile.cmake
+|           |   Makefile2
+|           |   progress.marks
+|           |   TargetDirectories.txt
+|           |   
+|           +---.vs
+|           |   |   ProjectSettings.json
+|           |   |   slnx.sqlite
+|           |   |   VSWorkspaceState.json
+|           |   |   
+|           |   \---CMakeFiles
+|           |       +---CopilotIndices
+|           |       |   \---17.12.53.23981
+|           |       |           CodeChunks.db
+|           |       |           SemanticSymbols.db
+|           |       |           SemanticSymbols.db-shm
+|           |       |           SemanticSymbols.db-wal
+|           |       |           
+|           |       +---FileContentIndex
+|           |       |       20e6f692-95f1-4883-bed4-604109da4145.vsidx
+|           |       |       
+|           |       \---v17
+|           |               Browse.VC.db
+|           |               DocumentLayout.json
+|           |               
+|           +---4.0.1
+|           |   |   CMakeCXXCompiler.cmake
+|           |   |   CMakeDetermineCompilerABI_CXX.bin
+|           |   |   CMakeSystem.cmake
+|           |   |   
+|           |   \---CompilerIdCXX
+|           |       |   a.out
+|           |       |   CMakeCXXCompilerId.cpp
+|           |       |   
+|           |       \---tmp
+|           +---CMakeScratch
+|           +---face_detector.dir
+|           |       build.make
+|           |       cmake_clean.cmake
+|           |       compiler_depend.make
+|           |       compiler_depend.ts
+|           |       depend.make
+|           |       DependInfo.cmake
+|           |       flags.make
+|           |       link.txt
+|           |       main.cpp.o
+|           |       main.cpp.o.d
+|           |       progress.make
+|           |       
+|           +---face_recognizer.dir
+|           |       build.make
+|           |       cmake_clean.cmake
+|           |       compiler_depend.internal
+|           |       compiler_depend.make
+|           |       compiler_depend.ts
+|           |       depend.make
+|           |       DependInfo.cmake
+|           |       flags.make
+|           |       link.txt
+|           |       main.cpp.o
+|           |       main.cpp.o.d
+|           |       progress.make
+|           |       
+|           +---image_viewer.dir
+|           |       build.make
+|           |       cmake_clean.cmake
+|           |       compiler_depend.make
+|           |       compiler_depend.ts
+|           |       depend.make
+|           |       DependInfo.cmake
+|           |       flags.make
+|           |       link.txt
+|           |       main.cpp.o
+|           |       main.cpp.o.d
+|           |       progress.make
+|           |       
+|           +---pkgRedirects
+|           +---video_face_recognizer.dir
+|           |       build.make
+|           |       cmake_clean.cmake
+|           |       compiler_depend.make
+|           |       compiler_depend.ts
+|           |       depend.make
+|           |       DependInfo.cmake
+|           |       flags.make
+|           |       link.txt
+|           |       main.cpp.o
+|           |       main.cpp.o.d
+|           |       progress.make
+|           |       
+|           \---webcam_face_recognizer.dir
+|                   build.make
+|                   cmake_clean.cmake
+|                   compiler_depend.make
+|                   compiler_depend.ts
+|                   depend.make
+|                   DependInfo.cmake
+|                   flags.make
+|                   link.txt
+|                   main.cpp.o
+|                   main.cpp.o.d
+|                   progress.make
+|                   
+\---opencv-facerec-webcam
+    |   CMakeLists.txt
+    |   face_recognition_sface_2021dec.onnx
+    |   haarcascade_frontalface_alt.xml
+    |   main.cpp
+    |   opencv_world4110.lib
+    |   opencv_world4110d.lib
+    |   
+    \---build
+        |   cmake_install.cmake
+        |   face_detector
+        |   face_recognizer
+        |   image_viewer
+        |   Makefile
+        |   video_face_recognizer
+        |   webcam_face_recognizer
+        |   
+        \---CMakeFiles
+            |   cmake.check_cache
+            |   CMakeConfigureLog.yaml
+            |   CMakeDirectoryInformation.cmake
+            |   InstallScripts.json
+            |   Makefile.cmake
+            |   Makefile2
+            |   progress.marks
+            |   TargetDirectories.txt
+            |   
+            +---4.0.1
+            |   |   CMakeCXXCompiler.cmake
+            |   |   CMakeDetermineCompilerABI_CXX.bin
+            |   |   CMakeSystem.cmake
+            |   |   
+            |   \---CompilerIdCXX
+            |       |   a.out
+            |       |   CMakeCXXCompilerId.cpp
+            |       |   
+            |       \---tmp
+            +---CMakeScratch
+            +---face_detector.dir
+            |       build.make
+            |       cmake_clean.cmake
+            |       compiler_depend.make
+            |       compiler_depend.ts
+            |       depend.make
+            |       DependInfo.cmake
+            |       flags.make
+            |       link.txt
+            |       main.cpp.o
+            |       main.cpp.o.d
+            |       progress.make
+            |       
+            +---face_recognizer.dir
+            |       build.make
+            |       cmake_clean.cmake
+            |       compiler_depend.internal
+            |       compiler_depend.make
+            |       compiler_depend.ts
+            |       depend.make
+            |       DependInfo.cmake
+            |       flags.make
+            |       link.txt
+            |       main.cpp.o
+            |       main.cpp.o.d
+            |       progress.make
+            |       
+            +---image_viewer.dir
+            |       build.make
+            |       cmake_clean.cmake
+            |       compiler_depend.make
+            |       compiler_depend.ts
+            |       depend.make
+            |       DependInfo.cmake
+            |       flags.make
+            |       link.txt
+            |       main.cpp.o
+            |       main.cpp.o.d
+            |       progress.make
+            |       
+            +---pkgRedirects
+            +---video_face_recognizer.dir
+            |       build.make
+            |       cmake_clean.cmake
+            |       compiler_depend.make
+            |       compiler_depend.ts
+            |       depend.make
+            |       DependInfo.cmake
+            |       flags.make
+            |       link.txt
+            |       main.cpp.o
+            |       main.cpp.o.d
+            |       progress.make
+            |       
+            \---webcam_face_recognizer.dir
+                    build.make
+                    cmake_clean.cmake
+                    compiler_depend.make
+                    compiler_depend.ts
+                    depend.make
+                    DependInfo.cmake
+                    flags.make
+                    link.txt
+                    main.cpp.o
+                    main.cpp.o.d
+                    progress.make
+                    
